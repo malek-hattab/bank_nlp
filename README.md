@@ -1,8 +1,8 @@
-## 📓 Notebook d’entraînement et d’évaluation (Google Colab)
+##  Notebook d’entraînement et d’évaluation (Google Colab)
 
 Le notebook complet d’entraînement et d’analyse du système NLP est disponible dans le dépôt :
 
-📁 `notebooks/NLP_BANK`
+`notebooks/NLP_BANK`
 
 Ce notebook couvre l’ensemble de la partie Machine Learning, notamment :
 
@@ -18,11 +18,11 @@ Ce notebook constitue la référence principale pour la partie modélisation et 
 
 ---
 
-## 🌐 Déploiement Cloud (Microsoft Azure)
+##  Déploiement Cloud (Microsoft Azure)
 
 L’API d’analyse NLP a été déployée sur **Microsoft Azure** en utilisant **Azure Container Apps**.
 
-### 🔗 API publique
+###  API publique
 
 - Interface Swagger (documentation interactive) :  
   https://bank-nlp-api.whiteflower-49131d93.francecentral.azurecontainerapps.io/docs
@@ -40,7 +40,7 @@ Cet endpoint reçoit un message client et retourne :
 
 ---
 
-### 🖥️ Interface utilisateur (Streamlit)
+###  Interface utilisateur (Streamlit)
 
 Deux déploiements de l’interface Streamlit ont été réalisés :
 
@@ -50,4 +50,4 @@ Deux déploiements de l’interface Streamlit ont été réalisés :
 - **Azure Container Apps** (intégration complète avec l’API) :  
   https://bank-nlp-ui.whiteflower-49131d93.francecentral.azurecontainerapps.io
 
-⚠️ L’interface Streamlit consomme directement l’API NLP déployée sur Azure.
+ L’interface Streamlit consomme directement l’API NLP déployée sur Azure.

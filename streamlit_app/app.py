@@ -18,6 +18,8 @@ st.set_page_config(
 )
 
 API_URL = os.getenv("API_URL", "http://127.0.0.1:8000")
+st.write("API_URL utilisée :", API_URL)
+
 LOGIN_CLIENT_USER = os.getenv("CLIENT_USER", "client")
 LOGIN_CLIENT_PASS = os.getenv("CLIENT_PASS", "client123")
 LOGIN_BANK_USER = os.getenv("BANK_USER", "bank")
